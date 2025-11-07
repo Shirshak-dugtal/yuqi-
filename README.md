@@ -6,6 +6,7 @@ A full-stack e-commerce application with a sleek black & white design, inspired 
 ![React](https://img.shields.io/badge/React-18.2.0-blue)
 ![Node.js](https://img.shields.io/badge/Node.js-Express-green)
 
+https://github.com/user-attachments/assets/ece5fa62-a529-4e5c-b67a-92823ab81663
 ## 🚀 Features
 
 - **15 Premium Products** - Clothing, footwear, and accessories
